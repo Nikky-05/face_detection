@@ -102,14 +102,10 @@ def verify():
         "success": True,
         "match": bool(match),
         "threshold": threshold,
-        "similarities": {
-            "cosine": cos,
-            "percent": percent
-        },
-        "details": {
-            "selfie": selfie_fn,
-            "document": doc_fn
-        }
+        "cosine": cos,
+        "percent_similarity": percent,
+        "selfie_url": f"/uploads/{selfie_fn}",
+        "document_url": f"/uploads/{doc_fn}"
     }
     return jsonify(response)
 
